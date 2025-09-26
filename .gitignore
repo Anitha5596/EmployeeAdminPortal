@@ -1,0 +1,18 @@
+# Visual Studio / .NET Core ignores
+
+# Build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Other
+*.vsidx
+*.vssscc
+*.vsscc
